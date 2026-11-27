@@ -83,7 +83,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">PR 2026</div><img src='images/dimvs.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Pattern Recognition</div><img src='images/dimvs.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Efficient Multi-View Stereo with Depth-Aware Iterations and Hybrid Loss Strategy](https://www.sciencedirect.com/science/article/abs/pii/S003132032501163X)
@@ -142,4 +142,4 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 
 # 💬 Academic Services
 - Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026, NeurIPS 2026, AAAI 2027, CVPR 2027, ICML 2027, ACM MM 2027.
-- Journal Reviewer: IJCV, TMM.
+- Journal Reviewer: International Journal of Computer Vision (IJCV), IEEE Transactions on Multimedia (TMM).
