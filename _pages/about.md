@@ -94,6 +94,18 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-text' markdown="1">
+
+**ICASSP 2024**
+
+[DI-MVS: Learning Efficient Multi-View Stereo With Depth-Aware Iterations](https://ieeexplore.ieee.org/document/10446533)
+
+**Jianfei Jiang**, Mingwei Cao, Jun Yi, Chenglong Li
+
+[**Paper**](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10446533) / [**Github**](https://github.com/JianfeiJ/DI-MVS)
+
+</div>
+</div>
 
 # 📝 Preprints
 
