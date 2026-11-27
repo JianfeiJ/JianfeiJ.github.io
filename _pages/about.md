@@ -94,9 +94,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-text' markdown="1">
-
-**ICASSP 2024**
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICASSP 2024</div><img src='images/di-mvs-icassp.png' alt="DI-MVS framework architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
 [DI-MVS: Learning Efficient Multi-View Stereo With Depth-Aware Iterations](https://ieeexplore.ieee.org/document/10446533)
 
