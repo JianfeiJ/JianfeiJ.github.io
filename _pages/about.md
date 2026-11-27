@@ -20,17 +20,33 @@ redirect_from:
 # 👋 Welcome
 I am a second-year PhD student at the University of Science and Technology Beijing advised by <a href="https://scholar.google.com/citations?user=32hwVLEAAAAJ&hl=zh-CN">Prof. Huimin Ma</a>.
 
-My research interest includes 3D Reconstruction especially on Multi-View Stereo and Gaussian Splatting.
+My research focuses on 3D reconstruction and world model.
 
 Feel free to contact me via Email if you are interested in discussing or collaborating with me.
 
 # 🔥 News
+- *2026.10*: &nbsp;🎉🎉 I received the National Scholarship for Doctoral Students.
+- *2026.09*: &nbsp;🎉🎉 BridgeMVS has been accepted by NeurIPS 2026.
 - *2025.09*: &nbsp;🎉🎉 MVSMamba has been accepted by NeurIPS 2025.
 - *2025.09*: &nbsp;🎉🎉 DI-MVS++ has been accepted by Pattern Recognition.
 - *2025.06*: &nbsp;🎉🎉 MonoMVSNet has been accepted by ICCV 2025.
 - *2024.12*: &nbsp;🎉🎉 RRT-MVS has been accepted by AAAI 2025.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/bridgemvs.png' alt="BridgeMVS architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion](https://arxiv.org/abs/2611.30787)
+
+**Jianfei Jiang**\*, Haochen Yu\*, Qiankun Liu, Rui Yang, Hongyuan Liu, Xianglong Meng, Jiansheng Chen, Huimin Ma
+
+\* Equal contribution.
+
+[**Github**](https://github.com/JianfeiJ/BridgeMVS)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2025</div><img src='images/mvsmamba.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -104,6 +120,8 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 </div>
 
 # 🎖 Honors and Awards
+- National Scholarship for Doctoral Students (博士生国家奖学金), October 2026.
+- **Top Reviewer**, NeurIPS 2026.
 - 中国科协青年科技人才培育工程博士生专项计划
 
 # 📖 Educations
@@ -112,8 +130,8 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 - *2017.09 - 2021.06*, B.E. in Network Engineering, Jiangxi Normal University
 
 # 💬 Academic Services
-- Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026.
-- Journal Reviewer: IJCV.
+- Conference Reviewer: NeurIPS 2026, AAAI 2026, AAAI 2027, ACM MM 2027, CVPR 2026, CVPR 2027, ICML 2027, ECCV 2026.
+- Journal Reviewer: IJCV, IEEE Transactions on Multimedia (TMM).
 
 # 💻 Internships
 ...
