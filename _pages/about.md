@@ -37,7 +37,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/bridgemvs.png' alt="BridgeMVS architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion](https://arxiv.org/abs/2611.30787)
+[BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion](https://openreview.net/pdf?id=Z1iGG61Tr4)
 
 **Jianfei Jiang**\*, Haochen Yu\*, Qiankun Liu, Rui Yang, Hongyuan Liu, Xianglong Meng, Jiansheng Chen, Huimin Ma
 
