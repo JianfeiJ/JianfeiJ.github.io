@@ -79,7 +79,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 **Jianfei Jiang**, Liyong Wang, Haochen Yu, Tianyu Hu, Jiansheng Chen, Huimin Ma
 
 
-[**Github**](https://github.com/JianfeiJ/RRT-MVS)
+[**Paper**](https://ojs.aaai.org/index.php/AAAI/article/download/32418/34573) / [**Github**](https://github.com/JianfeiJ/RRT-MVS)
 </div>
 </div>
 
@@ -90,7 +90,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 **Jianfei Jiang**, Huimin Ma
 
-[**Github**](https://github.com/JianfeiJ/DI-MVS)
+[**Paper**](https://www.sciencedirect.com/science/article/pii/S003132032501163X/pdfft?isDTMRedir=true&download=true) / [**Github**](https://github.com/JianfeiJ/DI-MVS)
 </div>
 </div>
 
