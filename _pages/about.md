@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 
 # 👋 Welcome
-I am a third-year PhD candidate at the University of Science and Technology Beijing advised by <a href="https://scholar.google.com/citations?user=32hwVLEAAAAJ&hl=zh-CN">Prof. Huimin Ma</a>.
+I am a third-year PhD student at the University of Science and Technology Beijing advised by <a href="https://scholar.google.com/citations?user=32hwVLEAAAAJ&hl=zh-CN">Prof. Huimin Ma</a>.
 
 My research focuses on 3D Reconstruction (Multi-View Stereo, Gaussian Splatting) and World Model.
 
@@ -120,15 +120,15 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 </div>
 
 # 🎖 Honors and Awards
-- 中国科协青年科技人才培育工程博士生专项计划
+- CAST Young Scientific and Technological Talent Cultivation Project – Special Program for Doctoral Students (中国科协青年科技人才培育工程博士生专项计划)
 - National Scholarship for Doctoral Students (博士生国家奖学金)
 - **Top Reviewer**, NeurIPS 2026.
 
 # 📖 Educations
-- *2024.09 - present*, Ph.D. candidate in Computer Science and Technology, University of Science and Technology Beijing
+- *2024.09 - present*, Ph.D. student in Computer Science and Technology, University of Science and Technology Beijing
 - *2021.09 - 2024.06*, M.E. in Artificial Intelligence, Anhui University
 - *2017.09 - 2021.06*, B.E. in Network Engineering, Jiangxi Normal University
 
 # 💬 Academic Services
-- Conference Reviewer: NeurIPS 2026, AAAI 2026, AAAI 2027, ACM MM 2027, CVPR 2026, CVPR 2027, ICML 2027, ECCV 2026.
-- Journal Reviewer: IJCV, IEEE Transactions on Multimedia (TMM).
+- Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026, NeurIPS 2026, AAAI 2027, CVPR 2027, ICML 2027, ACM MM 2027.
+- Journal Reviewer: IJCV, TMM.
