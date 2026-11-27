@@ -20,7 +20,7 @@ redirect_from:
 # 👋 Welcome
 I am a second-year PhD student at the University of Science and Technology Beijing advised by <a href="https://scholar.google.com/citations?user=32hwVLEAAAAJ&hl=zh-CN">Prof. Huimin Ma</a>.
 
-My research focuses on 3D reconstruction and world model.
+My research focuses on 3D Reconstruction (Multi-View Stereo, Gaussian Splatting) and World Model.
 
 Feel free to contact me via Email if you are interested in discussing or collaborating with me.
 

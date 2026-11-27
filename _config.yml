@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Jianfei Jiang"
-description              : "PhD student working on 3D reconstruction and world model."
+description              : "PhD student working on 3D Reconstruction (Multi-View Stereo, Gaussian Splatting) and World Model."
 repository               : "JianfeiJ/JianfeiJ.github.io"
 google_scholar_stats_use_cdn : false
 
