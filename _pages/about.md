@@ -132,7 +132,7 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 </div>
 
 # 🎖 Honors and Awards
-- CAST Young Scientific and Technological Talent Cultivation Project – Special Program for Doctoral Students (中国科协青年科技人才培育工程博士生专项计划)
+- Doctoral Student Program of Young S&T Talent Cultivation Project, CAST (中国科协青年科技人才培育工程博士生专项计划)
 - National Scholarship for Doctoral Students (博士生国家奖学金)
 - **Top Reviewer**, NeurIPS 2026.
 
