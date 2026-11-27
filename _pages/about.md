@@ -43,7 +43,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 \* Equal contribution.
 
-[**Github**](https://github.com/JianfeiJ/BridgeMVS)
+[**arXiv**](https://arxiv.org/abs/2611.30787) / [**Github**](https://github.com/JianfeiJ/BridgeMVS)
 
 </div>
 </div>
@@ -120,9 +120,9 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 </div>
 
 # 🎖 Honors and Awards
-- National Scholarship for Doctoral Students (博士生国家奖学金), October 2026.
-- **Top Reviewer**, NeurIPS 2026.
 - 中国科协青年科技人才培育工程博士生专项计划
+- National Scholarship for Doctoral Students (博士生国家奖学金)
+- **Top Reviewer**, NeurIPS 2026.
 
 # 📖 Educations
 - *2024.09 - present*, Ph.D. candidate in Computer Science and Technology, University of Science and Technology Beijing
