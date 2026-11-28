@@ -141,5 +141,5 @@ Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng 
 - *2017.09 - 2021.06*, B.E. in Network Engineering, Jiangxi Normal University
 
 # 💬 Academic Services
-- Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026, NeurIPS 2026, AAAI 2027, CVPR 2027, ICML 2027, ACM MM 2027.
+- Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026, ACM MM 2026, NeurIPS 2026, AAAI 2027, CVPR 2027, ICML 2027.
 - Journal Reviewer: International Journal of Computer Vision (IJCV), IEEE Transactions on Multimedia (TMM).
