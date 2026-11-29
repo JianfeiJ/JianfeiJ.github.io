@@ -106,30 +106,6 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 </div>
 </div>
 
-# 📝 Preprints
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2025</div><img src='images/xyzcylinder.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[XYZCylinder: Feedforward Reconstruction for Driving Scenes Based on A Unified Cylinder Lifting Method](https://arxiv.org/abs/2510.07856)
-
-Haochen Yu, Qiankun Liu, Hongyuan Liu, **Jianfei Jiang**, Juntao Lyu, Jiansheng Chen, Huimin Ma
-
-[**Project**](https://yuyuyu223.github.io/XYZCYlinder-projectpage/) / [**Github**](https://github.com/yuyuyu223/XYZCylinder) 
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv 2025</div><img src='images/instdrive.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[InstDrive: Instance-Aware 3D Gaussian Splatting for Driving Scenes](https://arxiv.org/abs/2508.12015)
-
-Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng Chen, Huimin Ma
-
-</div>
-</div>
-
 # 🎖 Honors and Awards
 - Doctoral Student Program of Young S&T Talent Cultivation Project, CAST (中国科协青年科技人才培育工程博士生专项计划)
 - National Scholarship for Doctoral Students (博士生国家奖学金)
