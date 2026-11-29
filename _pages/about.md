@@ -39,7 +39,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [BridgeMVS: Bridging Multi-View Stereo and Monodepth via Bidirectional Dynamic Fusion](https://openreview.net/pdf?id=Z1iGG61Tr4)
 
-**Jianfei Jiang**\*, Haochen Yu\*, Qiankun Liu, Rui Yang, Hongyuan Liu, Xianglong Meng, Jiansheng Chen, Huimin Ma
+**Jianfei Jiang**\*, Haochen Yu\*, Qiankun Liu, Rui Yang, Hongyuan Liu,<br>
+Xianglong Meng, Jiansheng Chen, Huimin Ma
 
 \* Equal contribution.
 
@@ -53,7 +54,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [MVSMamba: Multi-View Stereo with State Space Model](https://openreview.net/pdf?id=DLVn11YIHx)
 
-**Jianfei Jiang**, Qiankun Liu, Hongyuan Liu, Haochen Yu, Liyong Wang, Jiansheng Chen, Huimin Ma
+**Jianfei Jiang**, Qiankun Liu, Hongyuan Liu, Haochen Yu, Liyong Wang,<br>
+Jiansheng Chen, Huimin Ma
 
 [**Arxiv**](https://arxiv.org/abs/2511.01315) / [**Github**](https://github.com/JianfeiJ/MVSMamba)
 
@@ -65,7 +67,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [MonoMVSNet: Monocular Priors Guided Multi-View Stereo Network](https://openaccess.thecvf.com/content/ICCV2025/html/Jiang_MonoMVSNet_Monocular_Priors_Guided_Multi-View_Stereo_Network_ICCV_2025_paper.html)
 
-**Jianfei Jiang**, Qiankun Liu, Haochen Yu, Hongyuan Liu, Liyong Wang, Jiansheng Chen, Huimin Ma
+**Jianfei Jiang**, Qiankun Liu, Haochen Yu, Hongyuan Liu, Liyong Wang,<br>
+Jiansheng Chen, Huimin Ma
 
 [**Arxiv**](https://arxiv.org/abs/2507.11333) / [**Github**](https://github.com/JianfeiJ/MonoMVSNet)
 </div>
@@ -76,7 +79,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [RRT-MVS: Recurrent Regularization Transformer for Multi-View Stereo](https://ojs.aaai.org/index.php/AAAI/article/view/32418)
 
-**Jianfei Jiang**, Liyong Wang, Haochen Yu, Tianyu Hu, Jiansheng Chen, Huimin Ma
+**Jianfei Jiang**, Liyong Wang, Haochen Yu, Tianyu Hu, Jiansheng Chen,<br>
+Huimin Ma
 
 
 [**Paper**](https://ojs.aaai.org/index.php/AAAI/article/download/32418/34573) / [**Github**](https://github.com/JianfeiJ/RRT-MVS)
@@ -113,7 +117,8 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [XYZCylinder: Feedforward Reconstruction for Driving Scenes Based on A Unified Cylinder Lifting Method](https://arxiv.org/abs/2510.07856)
 
-Haochen Yu, Qiankun Liu, Hongyuan Liu, **Jianfei Jiang**, Juntao Lyu, Jiansheng Chen, Huimin Ma
+Haochen Yu, Qiankun Liu, Hongyuan Liu, **Jianfei Jiang**, Juntao Lyu,<br>
+Jiansheng Chen, Huimin Ma
 
 [**Project**](https://yuyuyu223.github.io/XYZCYlinder-projectpage/) / [**Github**](https://github.com/yuyuyu223/XYZCylinder) 
 
@@ -125,7 +130,8 @@ Haochen Yu, Qiankun Liu, Hongyuan Liu, **Jianfei Jiang**, Juntao Lyu, Jiansheng 
 
 [InstDrive: Instance-Aware 3D Gaussian Splatting for Driving Scenes](https://arxiv.org/abs/2508.12015)
 
-Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu, Jiansheng Chen, Huimin Ma
+Hongyuan Liu, Haochen Yu, Bochao Zou, **Jianfei Jiang**, Qiankun Liu,<br>
+Jiansheng Chen, Huimin Ma
 
 </div>
 </div>
