@@ -99,7 +99,7 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 
 [DI-MVS: Learning Efficient Multi-View Stereo With Depth-Aware Iterations](https://ieeexplore.ieee.org/document/10446533)
 
-**Jianfei Jiang**, Mingwei Cao, Jun Yi, Chenglong Li
+**Jianfei Jiang** et al.
 
 [**Paper**](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10446533) / [**Github**](https://github.com/JianfeiJ/DI-MVS)
 
