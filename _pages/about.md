@@ -25,6 +25,7 @@ My research focuses on 3D Reconstruction (Multi-View Stereo, Gaussian Splatting)
 Feel free to contact me via Email if you are interested in discussing or collaborating with me.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 MVSPro has been accepted by AAAI 2027 (Co-first author).
 - *2026.10*: &nbsp;🎉🎉 I received the National Scholarship for Doctoral Students.
 - *2026.09*: &nbsp;🎉🎉 BridgeMVS has been accepted by NeurIPS 2026.
 - *2025.09*: &nbsp;🎉🎉 MVSMamba has been accepted by NeurIPS 2025.
@@ -33,6 +34,18 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 - *2024.12*: &nbsp;🎉🎉 RRT-MVS has been accepted by AAAI 2025.
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/mvspro.png' alt="MVSPro architecture" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+MVSPro: Multi-View Stereo with Probability Volume Diffusion
+
+Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
+
+\* Equal contribution.
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/bridgemvs.png' alt="BridgeMVS architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
