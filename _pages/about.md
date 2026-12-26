@@ -44,7 +44,7 @@ Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
 
 \* Equal contribution.
 
-[**arXiv**](https://arxiv.org/abs/2612.25898) / [**GitHub**](https://github.com/RuiYang26/MVSPro)
+[**Arxiv**](https://arxiv.org/abs/2612.25898) / [**GitHub**](https://github.com/RuiYang26/MVSPro)
 
 </div>
 </div>
@@ -58,7 +58,7 @@ Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
 
 \* Equal contribution.
 
-[**arXiv**](https://arxiv.org/abs/2611.30787) / [**Github**](https://github.com/JianfeiJ/BridgeMVS)
+[**Arxiv**](https://arxiv.org/abs/2611.30787) / [**Github**](https://github.com/JianfeiJ/BridgeMVS)
 
 </div>
 </div>
