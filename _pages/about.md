@@ -124,7 +124,7 @@ Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
 # 🎖 Honors and Awards
 - Doctoral Student Program of Young S&T Talent Cultivation Project, CAST (中国科协青年科技人才培育工程博士生专项计划)
 - National Scholarship for Doctoral Students (博士生国家奖学金)
-- Top Reviewer, NeurIPS 2026.
+- [Top Reviewer, NeurIPS 2026](https://neurips.cc/Conferences/2026/ProgramCommittee#main-reviewer-top-main-reviewers:~:text=Jianfei%20Jiang).
 
 # 📖 Educations
 - *2024.09 - present*, Ph.D. student in Computer Science and Technology, University of Science and Technology Beijing
