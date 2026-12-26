@@ -133,4 +133,4 @@ Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
 
 # 💬 Academic Services
 - Conference Reviewer: AAAI 2026, CVPR 2026, ECCV 2026, ACM MM 2026, NeurIPS 2026, AAAI 2027, CVPR 2027, ICML 2027.
-- Journal Reviewer: International Journal of Computer Vision (IJCV), IEEE Transactions on Multimedia (TMM).
+- Journal Reviewer: IJCV, TMM, PR.
