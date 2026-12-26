@@ -38,11 +38,13 @@ Feel free to contact me via Email if you are interested in discussing or collabo
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/mvspro.png' alt="MVSPro architecture" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-MVSPro: Multi-View Stereo with Probability Volume Diffusion
+[MVSPro: Multi-View Stereo with Probability Volume Diffusion](https://arxiv.org/abs/2612.25898)
 
 Rui Yang\*, **Jianfei Jiang**\*, Qiankun Liu, Huimin Ma
 
 \* Equal contribution.
+
+[**arXiv**](https://arxiv.org/abs/2612.25898) / [**GitHub**](https://github.com/RuiYang26/MVSPro)
 
 </div>
 </div>
